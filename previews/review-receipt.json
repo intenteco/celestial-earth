@@ -1,0 +1,123 @@
+{
+  "projection": {
+    "active_harmonic_order": 12,
+    "bounds_max": [
+      1.0,
+      1.00600004196167,
+      1.0199999809265137
+    ],
+    "bounds_min": [
+      -1.0,
+      -1.00600004196167,
+      -1.0
+    ],
+    "camera_aspect": 1.0,
+    "camera_distance": 4.914263725280762,
+    "camera_fit_margin": 1.0800000429153442,
+    "camera_target": [
+      0.0,
+      0.0,
+      0.009999990463256836
+    ],
+    "colors": "canonical-SurfaceReading",
+    "field_representation": "QuantizedMesh",
+    "holo_segment_count": 24,
+    "lighting": {
+      "ambient_intensity": 0.44999998807907104,
+      "clear_color": [
+        0.3400000035762787,
+        0.3400000035762787,
+        0.3400000035762787,
+        1.0
+      ],
+      "direct_intensity": 1.7999999523162842,
+      "environment_additive_fallback_rgb": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sun_direction": [
+        0.40824830532073975,
+        0.8164966106414795,
+        0.40824830532073975
+      ]
+    },
+    "materials": "canonical-MAT1",
+    "normals": "authored",
+    "requested_camera_distance": 4.914263725280762,
+    "screen_space_ao_available": true,
+    "screen_space_ao_radius_m": 0.05000000074505806,
+    "screen_space_ao_samples": 12,
+    "screen_space_ao_strength": 0.75,
+    "shadows_available": true,
+    "tangents": "absent-renderer-derived",
+    "texture_coordinates": "absent",
+    "triangle_count": 3744,
+    "vertex_count": 1890,
+    "vertical_tan_half_fov": 0.4142135679721832
+  },
+  "renderer": "QualiaDB webizen-render::VolumetricRenderer / PortalGpu native offscreen path",
+  "schema": "synth.native-10d-preview/v1",
+  "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
+  "source": {
+    "bytes": 63360,
+    "path": "\\\\?\\C:\\github\\synth\\production\\celestial-earth-space03-r2\\celestial-earth.10d",
+    "sha256": "c3a934f41b166f96045dabd7166aab85dd460a1531fa6c6a64f2f984c1246e58"
+  },
+  "textures": {
+    "asset_key": "outputs/celestial-earth.10d",
+    "hmc_sha256": "db970179c8e7a2afa897e17d97fff490f0e9bf68cc5941bf961ed079739a6173",
+    "requested": 0,
+    "resident": 0
+  },
+  "views": [
+    {
+      "bytes": 286779,
+      "camera_distance_applied": 4.914263725280762,
+      "camera_distance_requested": 4.914263725280762,
+      "camera_pitch": 0.2800000011920929,
+      "camera_target": [
+        0.0,
+        0.0,
+        0.009999990463256836
+      ],
+      "camera_yaw": 0.7200000286102295,
+      "file": "three-quarter-view-assumed.png",
+      "height": 2048,
+      "sha256": "5104441d01ea6022744d96bf33856c3407b1536f2cc3b89d6bc1d6a236042c56",
+      "width": 2048
+    },
+    {
+      "bytes": 251340,
+      "camera_distance_applied": 4.914263725280762,
+      "camera_distance_requested": 4.914263725280762,
+      "camera_pitch": 0.11999999731779099,
+      "camera_target": [
+        0.0,
+        0.0,
+        0.009999990463256836
+      ],
+      "camera_yaw": 1.5707963705062866,
+      "file": "side-view-assumed.png",
+      "height": 2048,
+      "sha256": "7911ef683f9e31be9029b8570255ca95a538391bc206f107fb01aa1a1fa2f51e",
+      "width": 2048
+    },
+    {
+      "bytes": 230990,
+      "camera_distance_applied": 4.914263725280762,
+      "camera_distance_requested": 4.914263725280762,
+      "camera_pitch": 0.11999999731779099,
+      "camera_target": [
+        0.0,
+        0.0,
+        0.009999990463256836
+      ],
+      "camera_yaw": 0.0,
+      "file": "front-view-assumed.png",
+      "height": 2048,
+      "sha256": "99d2a363f1313936533b3e457cdb3faeaa7cdf0ba39696bef92cedb2d3f9f38b",
+      "width": 2048
+    }
+  ]
+}

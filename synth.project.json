@@ -1,0 +1,10 @@
+{
+  "schema": "synth.project/v1",
+  "name": "celestial-earth",
+  "domain": "cosmos",
+  "fiction": false,
+  "quality_profile": "production16",
+  "entry_source": "source/celestial-earth.vibe",
+  "actuation_source": "source/actuation.vibe",
+  "manifest": "manifest.q42.yaml"
+}

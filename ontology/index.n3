@@ -1,0 +1,17 @@
+@prefix qualia: <https://qualiadb.org/ontology/> .
+@prefix cosmos: <https://ecopunk.org/ontology/cosmos#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://ecopunk.org/entity/cosmos/celestial-earth>
+    a cosmos:NaturalCosmicBody ;
+    dct:title "Celestial Earth (Planet Terra & Atmosphere)" ;
+    dct:creator "Timothy Charles Holborn" ;
+    dct:license <https://creativecommons.org/licenses/by-nc-nd/4.0/> ;
+    qualia:stratumL0 "hydrosphere_troposphere_geopotential_m64" ;
+    qualia:stratumL1 "skl2_oblique_axial_spin_and_precession_frame" ;
+    qualia:stratumL2 "baroclinic_atmosphere_and_oceanic_gyre_shell" ;
+    qualia:stratumL3 "n2_o2_h2o_co2_o3_atmospheric_spectroscopy" ;
+    qualia:stratumL4 "planetary_biosphere_chlorophyll_red_edge" ;
+    qualia:stratumL5 "tectonic_crust_cryosphere_and_biomes" ;
+    qualia:stratumL6QuantumPhysics "rayleigh_raman_scattering_and_geomagnetic_dynamo" .

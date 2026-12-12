@@ -1,0 +1,7 @@
+target/
+target-*/
+__pycache__/
+*.lock
+.DS_Store
+Thumbs.db
+webizen-world-import/

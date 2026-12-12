@@ -1,0 +1,43 @@
+---
+"@context":
+  "@vocab": "https://qualiadb.org/schema/q42#"
+  ecopunk: "https://ecopunk.org/ontology/biosphere#"
+  cosmos: "https://ecopunk.org/ontology/cosmos#"
+  qudt: "http://qudt.org/schema/qudt/"
+  unit: "http://qudt.org/vocab/unit/"
+  dct: "http://purl.org/dc/terms/"
+"@id": "https://ecopunk.org/entity/cosmos/celestial-earth"
+"@type":
+  - "HypermediaAssetManifest"
+  - "cosmos:NaturalCosmicBody"
+schema_version: "yaml-ld-q42/v2"
+name: "celestial-earth"
+slug: "celestial-earth"
+title: "Celestial Earth (Planet Terra & Atmosphere)"
+iau_designation: "Earth (IAU Planet III / Terra)"
+domain: "cosmos"
+epistemic_zone: "empirical"
+embodiment_mode: "holographic_10d_v2"
+fiction: false
+quality_profile: "production16"
+export_ai_tools: true
+dct:creator: "Timothy Charles Holborn"
+dct:license: "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+unit_scale_note: "Authored on unit host frame (R=1.0 m) scaled at runtime via OcsFrameNode.radius_m = 6371000.0 m"
+physical_parameters_si:
+  reference_radius_m: 6371000.0
+  reference_mass_kg: 5.9722e+24
+  sidereal_spin_period_s: 86164.0905
+  axial_obliquity_deg: 23.4393
+representation_profiles:
+  - "film"
+  - "open_world_game"
+  - "cartoon"
+multiscale_strata:
+  L0_Continuum: "hydrosphere_troposphere_geopotential_m64"
+  L1_RigidArticulated: "skl2_oblique_axial_spin_and_precession_frame"
+  L2_SoftBodyFluid: "baroclinic_atmosphere_and_oceanic_gyre_shell"
+  L3_MolecularChemical: "n2_o2_h2o_co2_o3_atmospheric_spectroscopy"
+  L4_CellularBiological: "planetary_biosphere_chlorophyll_red_edge"
+  L5_EcologicalGeomorphic: "tectonic_crust_cryosphere_and_biomes"
+  L6_QuantumPhysics: "rayleigh_raman_scattering_and_geomagnetic_dynamo"

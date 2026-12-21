@@ -41,3 +41,13 @@ multiscale_strata:
   L4_CellularBiological: "planetary_biosphere_chlorophyll_red_edge"
   L5_EcologicalGeomorphic: "tectonic_crust_cryosphere_and_biomes"
   L6_QuantumPhysics: "rayleigh_raman_scattering_and_geomagnetic_dynamo"
+odrl_policy:
+  policy_id: "PC-PAYDOWN-1.0"
+  attribution_required: true
+  free_for_natural_persons: true
+  perpetual_fees_prohibited: true
+  author_attribution: "Copyright (c) 2026 Timothy Charles Holborn (CC BY-NC-ND 4.0)"
+maturity_tier: "M0"
+provenance:
+  was_derived_from: "urn:sha256:6369adf7caf68097c0c08d5ef1916a938d0eee6644b645c2eb260c9e691c3725"
+  pre_upgrade_sha256: "6369adf7caf68097c0c08d5ef1916a938d0eee6644b645c2eb260c9e691c3725"

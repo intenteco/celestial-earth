@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 63360,
-    "path": "\\\\?\\C:\\github\\synth\\production\\celestial-earth-space03-r2\\celestial-earth.10d",
+    "path": "\\/?/<workspace>/synth/production/celestial-earth-space03-r2/celestial-earth.10d",
     "sha256": "c3a934f41b166f96045dabd7166aab85dd460a1531fa6c6a64f2f984c1246e58"
   },
   "textures": {

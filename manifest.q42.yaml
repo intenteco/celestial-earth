@@ -1,53 +1,78 @@
----
-"@context":
-  "@vocab": "https://qualiadb.org/schema/q42#"
-  ecopunk: "https://ecopunk.org/ontology/biosphere#"
-  cosmos: "https://ecopunk.org/ontology/cosmos#"
-  qudt: "http://qudt.org/schema/qudt/"
-  unit: "http://qudt.org/vocab/unit/"
-  dct: "http://purl.org/dc/terms/"
-"@id": "https://ecopunk.org/entity/cosmos/celestial-earth"
-"@type":
-  - "HypermediaAssetManifest"
-  - "cosmos:NaturalCosmicBody"
-schema_version: "yaml-ld-q42/v2"
-name: "celestial-earth"
-slug: "celestial-earth"
-title: "Celestial Earth (Planet Terra & Atmosphere)"
-iau_designation: "Earth (IAU Planet III / Terra)"
-domain: "cosmos"
-epistemic_zone: "empirical"
-embodiment_mode: "holographic_10d_v2"
+# Copyright (c) 2026 Timothy Charles Holborn. Licensed under CC BY-NC-ND 4.0
+'@context':
+  '@vocab': https://ns.civics.au/qualiadb/schema/q42#
+  biosphere: https://ns.civics.au/biosphere#
+  cosmos: https://ns.civics.au/cosmos#
+  dct: http://purl.org/dc/terms/
+'@id': https://ns.civics.au/eco-intent/entity/cosmos/celestial-earth
+'@type':
+- HypermediaAssetManifest
+- cosmos:NaturalCosmicBody
+schema: yaml-ld-q42/v2
+name: celestial-earth
+slug: celestial-earth
+title: Celestial Earth (Planet Terra)
+domain: cosmos
+epistemic_class: empirical
+embodiment_mode: holographic_10d_v2
 fiction: false
-quality_profile: "production16"
+quality_profile: production16
 export_ai_tools: true
-dct:creator: "Timothy Charles Holborn"
-dct:license: "https://creativecommons.org/licenses/by-nc-nd/4.0/"
-unit_scale_note: "Authored on unit host frame (R=1.0 m) scaled at runtime via OcsFrameNode.radius_m = 6371000.0 m"
-physical_parameters_si:
-  reference_radius_m: 6371000.0
-  reference_mass_kg: 5.9722e+24
-  sidereal_spin_period_s: 86164.0905
-  axial_obliquity_deg: 23.4393
-representation_profiles:
-  - "film"
-  - "open_world_game"
-  - "cartoon"
-multiscale_strata:
-  L0_Continuum: "hydrosphere_troposphere_geopotential_m64"
-  L1_RigidArticulated: "skl2_oblique_axial_spin_and_precession_frame"
-  L2_SoftBodyFluid: "baroclinic_atmosphere_and_oceanic_gyre_shell"
-  L3_MolecularChemical: "n2_o2_h2o_co2_o3_atmospheric_spectroscopy"
-  L4_CellularBiological: "planetary_biosphere_chlorophyll_red_edge"
-  L5_EcologicalGeomorphic: "tectonic_crust_cryosphere_and_biomes"
-  L6_QuantumPhysics: "rayleigh_raman_scattering_and_geomagnetic_dynamo"
+dct:creator: Timothy Charles Holborn
+dct:license: CC-BY-NC-ND-4.0
+multi_scale_layers:
+- L0Continuum
+- L1RigidArticulatedPgaXpbd
+- L2SoftBodyFluid
+- L3MolecularChemical
+- L4CellularBiological
+- L5EcologicalGeomorphic
+- L6QuantumPhysics
+computational_strata:
+  L0_Continuum: planetary_geopotential_and_gravitational_field_m64
+  L1_RigidArticulated: keplerian_sidereal_ephemeris_rotation_frame
+  L2_SoftBodyFluid: atmospheric_circulation_or_plasma_envelope_shell
+  L3_MolecularChemical: spectroscopic_atmospheric_and_regolith_composition
+  L4_CellularBiological: habitability_index_or_biosignature_reference
+  L5_EcologicalGeomorphic: crustal_tectonics_albedo_and_macro_landforms
+  L6_QuantumPhysics: rayleigh_mie_scattering_solar_emission_and_dynamo
+human_rights_governance:
+  agreement_basis: Permissive Commons and UDHR Article 27(2) / ICESCR Article 15(1)(c)
+  moral_rights_protected: true
 odrl_policy:
-  policy_id: "PC-PAYDOWN-1.0"
+  policy_id: PC-PAYDOWN-1.0
   attribution_required: true
   free_for_natural_persons: true
   perpetual_fees_prohibited: true
-  author_attribution: "Copyright (c) 2026 Timothy Charles Holborn (CC BY-NC-ND 4.0)"
-maturity_tier: "M0"
+  author_attribution: Copyright (c) 2026 Timothy Charles Holborn (CC BY-NC-ND 4.0)
+artifacts:
+  hmc: dist/celestial-earth.hmc
+  primary_10d: dist/celestial-earth-pbr.10d
+  film_10d: dist/derivatives/celestial-earth-film-h5.10d
+  game_10d: dist/derivatives/celestial-earth-game-h4-slim.10d
+  cartoon_10d: dist/derivatives/celestial-earth-cartoon.10d
+  custodianship_n3: source/custodianship.n3
+  actuation_vibe: source/actuation.vibe
+spatial_boundaries:
+  aabb_min_m:
+  - -1.0
+  - -1.0
+  - -1.0
+  aabb_max_m:
+  - 1.0
+  - 1.0
+  - 1.0
+  coordinate_frame: right_handed_y_up_meters
 provenance:
-  was_derived_from: "urn:sha256:6369adf7caf68097c0c08d5ef1916a938d0eee6644b645c2eb260c9e691c3725"
-  pre_upgrade_sha256: "6369adf7caf68097c0c08d5ef1916a938d0eee6644b645c2eb260c9e691c3725"
+  was_derived_from: 6369adf7caf68097c0c08d5ef1916a938d0eee6644b645c2eb260c9e691c3725
+  w5_eco1_hmc_sha256: 1f4ef4a424219a5292e999c67992a571d1f4e5b1744603771d551185b6e4a207
+  earth_landmask_source: Natural Earth 1:50m Public Domain (world-atlas@2.0.2/land-50m.json)
+  watermarked_textures_removed: true
+maturity_tier: M1
+human_review_status: PENDING_HUMAN_REVIEW
+art_approval: PENDING_HUMAN_REVIEW
+physical_parameters_si:
+  reference_radius_m: 6371000.0
+  sidereal_spin_period_s: 86164.0905
+  axial_obliquity_deg: 23.4393
+  reference_mass_kg: 5.9722e+24

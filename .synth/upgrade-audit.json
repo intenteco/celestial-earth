@@ -1,7 +1,7 @@
 {
   "slug": "celestial-earth",
   "root_kind": "eco-intent",
-  "local_path": "C:\\github\\eco-intent\\celestial-earth",
+  "local_path": "<workspace>\eco-intent\\celestial-earth",
   "target_github_repo": "https://github.com/intenteco/celestial-earth",
   "family_id": "flora_groundcover_herb",
   "batch_wave": "Wave 1 — IntentEco Groundcover & Catalog Taxa Completion",

@@ -1,10 +1,10 @@
-@prefix cosmos: <https://ecopunk.org/ontology/cosmos#> .
-@prefix ecopunk: <https://ecopunk.org/ontology/biosphere#> .
+@prefix cosmos: <https://ns.civics.au/cosmos#> .
+@prefix ecopunk: <https://ns.civics.au/biosphere#> .
 @prefix qudt: <http://qudt.org/schema/qudt/> .
 @prefix unit: <http://qudt.org/vocab/unit/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
-<https://ecopunk.org/entity/cosmos/celestial-earth>
+<https://ns.civics.au/eco-intent/entity/cosmos/celestial-earth>
     a cosmos:NaturalCosmicBody ;
     cosmos:iauDesignation "Earth (IAU Planet III / Terra)" ;
     ecopunk:domesticationStatus "natural_cosmic_phenomenon" ;
@@ -13,7 +13,7 @@
     cosmos:axialObliquityDeg "23.4393"^^xsd:double .
 
 {
-    <https://ecopunk.org/entity/cosmos/celestial-earth> cosmos:solarWindDynamicPressureNpa ?pdyn .
+    <https://ns.civics.au/eco-intent/entity/cosmos/celestial-earth> cosmos:solarWindDynamicPressureNpa ?pdyn .
 } => {
-    <https://ecopunk.org/entity/cosmos/celestial-earth> cosmos:drivesMagnetopauseCompressionMorph <https://ecopunk.org/entity/cosmos/celestial-earth#morph_dynamic_compression> .
+    <https://ns.civics.au/eco-intent/entity/cosmos/celestial-earth> cosmos:drivesMagnetopauseCompressionMorph <https://ns.civics.au/eco-intent/entity/cosmos/celestial-earth#morph_dynamic_compression> .
 } .

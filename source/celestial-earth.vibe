@@ -32,23 +32,17 @@ let bsdf = capability.invoke("hypermedia.surface.compile_bsdf_graph", {
     roughness: 0.36, metallic: 0.04, ior: 1.5, coat_weight: 0.0, thin_film_nm: 0.0
 });
 
-let pbr_base = capability.invoke("hypermedia.manifold.compile_10d_pbr", {
-    mesh: assembly.mesh,
+let pbr_base = capability.invoke("hypermedia.manifold.compile_10d_pbr", {mesh: assembly.mesh,
     source_10d: unwrapped.container_10d,
     tangents: mikkt.tangents,
     bsdf_graph: bsdf.bsdf_json,
-    colour_map: active_colour_png,
-    normal_map: surface_pbr_set.normal,
-    orm_map: surface_pbr_set.orm,
-    albedo: active_albedo_rgba,
     entity_iri: "https://ns.civics.au/eco-intent/entity/cosmos/celestial-earth",
     topology: true,
-    spatial_index: true
-});
+    spatial_index: true});
 
 let atm_assembly = capability.invoke("hypermedia.manifold.sweep_assembly_profile", {title:"Celestial Earth atmosphere shell",parts:[{key:"atmosphere",mesh:m_atmosphere,semantic_id:"cosmos:AtmosphereShell#atmosphere",color:[0.42,0.70,0.94,0.38],roughness:0.08,metallic:0.0,shading:"smooth"}]});
 let atm_unwrap = capability.invoke("hypermedia.surface.unwrap_slim", {mesh:atm_assembly.mesh,iterations:6});
-let atm_pbr = capability.invoke("hypermedia.manifold.compile_10d_pbr", {mesh:atm_assembly.mesh,source_10d:atm_unwrap.container_10d,albedo:surface_maps.colour,topology:true,spatial_index:true,entity_iri:"https://ns.civics.au/eco-intent/entity/cosmos/celestial-earth#atmosphere"});
+let atm_pbr = capability.invoke("hypermedia.manifold.compile_10d_pbr", {mesh:atm_assembly.mesh,source_10d:atm_unwrap.container_10d,topology:true,spatial_index:true,entity_iri:"https://ns.civics.au/eco-intent/entity/cosmos/celestial-earth#atmosphere"});
 
 
 let skl2 = capability.invoke("hypermedia.kinetics.compile_skl2_rig", {
@@ -148,8 +142,8 @@ let gtop_res = capability.invoke("qualia.topology.harbour_gtop_geometry_graphs",
 
 let lod1_mesh = capability.invoke("hypermedia.manifold.simplify", { mesh: assembly.mesh, mode: "decimate", target_triangles: 512, max_error: 0.04 });
 let lod2_mesh = capability.invoke("hypermedia.manifold.simplify", { mesh: assembly.mesh, mode: "decimate", target_triangles: 128, max_error: 0.10 });
-let lod1_10d = capability.invoke("hypermedia.manifold.compile_10d_pbr", { mesh: lod1_mesh, albedo: active_albedo_rgba, entity_iri: "https://ns.civics.au/eco-intent/entity/cosmos/celestial-earth#lod1", topology: true, spatial_index: true });
-let lod2_10d = capability.invoke("hypermedia.manifold.compile_10d_pbr", { mesh: lod2_mesh, albedo: active_albedo_rgba, entity_iri: "https://ns.civics.au/eco-intent/entity/cosmos/celestial-earth#lod2", topology: true, spatial_index: true });
+let lod1_10d = capability.invoke("hypermedia.manifold.compile_10d_pbr", {mesh: lod1_mesh, entity_iri: "https://ns.civics.au/eco-intent/entity/cosmos/celestial-earth#lod1", topology: true, spatial_index: true});
+let lod2_10d = capability.invoke("hypermedia.manifold.compile_10d_pbr", {mesh: lod2_mesh, entity_iri: "https://ns.civics.au/eco-intent/entity/cosmos/celestial-earth#lod2", topology: true, spatial_index: true});
 
 let field_m64 = capability.invoke("hypermedia.geodesy.compile_m64", {
     origin_lat_lon: [0.0, 0.0], base_elevation_m: 0.0, grid_side: 16, record_mode: "strata",

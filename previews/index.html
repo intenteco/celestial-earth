@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
-<head><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" /><title>Synth .10d Preview · \\?\C:\github\eco-intent\celestial-earth\dist\celestial-earth-pbr.10d</title><style>
+<head><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" /><title>Synth .10d Preview · celestial-earth/dist/celestial-earth.10d</title><style>
 :root {
   --background: #0a1014;
   --surface: #0f171d;
@@ -370,8 +370,8 @@ input[type="text"]:focus, input[type="search"]:focus, textarea:focus {
   <main class="max-w-5xl mx-auto space-y-4">
     <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-5 shadow-sm space-y-3">
       <div class="text-xs font-mono uppercase tracking-wider text-[var(--muted-foreground)]">synth.native-10d-preview/v1 · Volumetric Turntable</div>
-      <h1 class="text-lg font-semibold font-mono truncate">\\?\C:\github\eco-intent\celestial-earth\dist\celestial-earth-pbr.10d</h1>
-      <div class="text-xs font-mono text-[var(--muted-foreground)]">SHA-256: 30a6aca2d34872a662da1e6fc77da61666f2a7d72eb04907d4479cd4bb9eb26e (2345152 B)</div>
+      <h1 class="text-lg font-semibold font-mono truncate">celestial-earth/dist/celestial-earth.10d</h1>
+      <div class="text-xs font-mono text-[var(--muted-foreground)]">SHA-256: 6c7425aa6fdcd11699b0bc541595ec8dc275ba217d9d0c0e83947b6f2994d346 (359424 B)</div>
       <div class="flex flex-wrap items-center gap-3 pt-2 border-t border-[var(--border)]">
         <button id="motion-play-btn" onclick="toggleMotionPlay()" class="px-3 py-1 rounded-md text-xs font-mono font-semibold border border-[var(--border)] bg-[var(--primary)] text-[var(--primary-foreground)]">Play Motion</button>
         <input id="motion-scrubber" type="range" min="0" max="2" value="0" oninput="selectView(parseInt(this.value,10))" class="w-48" />
@@ -386,7 +386,7 @@ input[type="text"]:focus, input[type="search"]:focus, textarea:focus {
         <span id="motion-frame-label" class="text-xs font-mono text-[var(--muted-foreground)]">Frame 1 / 3</span>
       </div>
       <div class="flex flex-wrap gap-2 pt-2"><button onclick="selectView(0)" class="px-3 py-1 rounded-md text-xs font-mono border border-[var(--border)] bg-[var(--background)]">three-quarter-view-assumed</button><button onclick="selectView(1)" class="px-3 py-1 rounded-md text-xs font-mono border border-[var(--border)] bg-[var(--background)]">side-view-assumed</button><button onclick="selectView(2)" class="px-3 py-1 rounded-md text-xs font-mono border border-[var(--border)] bg-[var(--background)]">front-view-assumed</button></div>
-      <div class="pt-2"><div id="view-0" class="view-panel space-y-2" style=""><div class="text-xs font-mono text-[var(--muted-foreground)]">Camera Angle: <span class="text-[var(--foreground)]">three-quarter-view-assumed</span> (673893 B)</div><div class="flex items-center justify-center rounded-lg border border-[var(--border)] bg-[var(--background)] p-3"><img src="three-quarter-view-assumed.png" alt="three-quarter-view-assumed" class="max-h-[420px] w-auto object-contain rounded" /></div></div><div id="view-1" class="view-panel space-y-2" style="display:none;"><div class="text-xs font-mono text-[var(--muted-foreground)]">Camera Angle: <span class="text-[var(--foreground)]">side-view-assumed</span> (673747 B)</div><div class="flex items-center justify-center rounded-lg border border-[var(--border)] bg-[var(--background)] p-3"><img src="side-view-assumed.png" alt="side-view-assumed" class="max-h-[420px] w-auto object-contain rounded" /></div></div><div id="view-2" class="view-panel space-y-2" style="display:none;"><div class="text-xs font-mono text-[var(--muted-foreground)]">Camera Angle: <span class="text-[var(--foreground)]">front-view-assumed</span> (673183 B)</div><div class="flex items-center justify-center rounded-lg border border-[var(--border)] bg-[var(--background)] p-3"><img src="front-view-assumed.png" alt="front-view-assumed" class="max-h-[420px] w-auto object-contain rounded" /></div></div></div>
+      <div class="pt-2"><div id="view-0" class="view-panel space-y-2" style=""><div class="text-xs font-mono text-[var(--muted-foreground)]">Camera Angle: <span class="text-[var(--foreground)]">three-quarter-view-assumed</span> (717024 B)</div><div class="flex items-center justify-center rounded-lg border border-[var(--border)] bg-[var(--background)] p-3"><img src="three-quarter-view-assumed.png" alt="three-quarter-view-assumed" class="max-h-[420px] w-auto object-contain rounded" /></div></div><div id="view-1" class="view-panel space-y-2" style="display:none;"><div class="text-xs font-mono text-[var(--muted-foreground)]">Camera Angle: <span class="text-[var(--foreground)]">side-view-assumed</span> (705417 B)</div><div class="flex items-center justify-center rounded-lg border border-[var(--border)] bg-[var(--background)] p-3"><img src="side-view-assumed.png" alt="side-view-assumed" class="max-h-[420px] w-auto object-contain rounded" /></div></div><div id="view-2" class="view-panel space-y-2" style="display:none;"><div class="text-xs font-mono text-[var(--muted-foreground)]">Camera Angle: <span class="text-[var(--foreground)]">front-view-assumed</span> (708015 B)</div><div class="flex items-center justify-center rounded-lg border border-[var(--border)] bg-[var(--background)] p-3"><img src="front-view-assumed.png" alt="front-view-assumed" class="max-h-[420px] w-auto object-contain rounded" /></div></div></div>
       <details class="text-xs pt-2"><summary class="cursor-pointer text-[var(--muted-foreground)] font-mono">Annotate Viewport Frame / Pin Feedback for Agent</summary>
         <div class="mt-2 p-3 rounded-lg bg-[var(--background)] border border-[var(--border)] space-y-2">
           <div class="flex gap-2">
@@ -417,7 +417,7 @@ input[type="text"]:focus, input[type="search"]:focus, textarea:focus {
       0.0,
       0.0
     ],
-    &quot;colors&quot;: &quot;absent-renderer-default&quot;,
+    &quot;colors&quot;: &quot;canonical-SurfaceReading&quot;,
     &quot;field_representation&quot;: &quot;QuantizedMesh&quot;,
     &quot;holo_segment_count&quot;: 24,
     &quot;lighting&quot;: {
@@ -458,21 +458,21 @@ input[type="text"]:focus, input[type="search"]:focus, textarea:focus {
   &quot;schema&quot;: &quot;synth.native-10d-preview/v1&quot;,
   &quot;scope&quot;: &quot;native readback PNG projection; not model acceptance or an adapter capability receipt&quot;,
   &quot;source&quot;: {
-    &quot;bytes&quot;: 2345152,
-    &quot;path&quot;: &quot;\\\\?\\C:\\github\\eco-intent\\celestial-earth\\dist\\celestial-earth-pbr.10d&quot;,
-    &quot;sha256&quot;: &quot;30a6aca2d34872a662da1e6fc77da61666f2a7d72eb04907d4479cd4bb9eb26e&quot;
+    &quot;bytes&quot;: 359424,
+    &quot;path&quot;: &quot;celestial-earth/dist/celestial-earth.10d&quot;,
+    &quot;sha256&quot;: &quot;6c7425aa6fdcd11699b0bc541595ec8dc275ba217d9d0c0e83947b6f2994d346&quot;
   },
   &quot;textures&quot;: {
-    &quot;asset_key&quot;: &quot;outputs/celestial-earth-pbr.10d&quot;,
+    &quot;asset_key&quot;: &quot;outputs/celestial-earth.10d&quot;,
     &quot;auto_discovered&quot;: true,
-    &quot;hmc_path&quot;: &quot;\\\\?\\C:\\github\\eco-intent\\celestial-earth\\dist\\celestial-earth.hmc&quot;,
-    &quot;hmc_sha256&quot;: &quot;4d39c8edf1ca22fc01b6d7e4a94e78db35d2258491b88c659ff70e7dc028d854&quot;,
-    &quot;requested&quot;: 0,
-    &quot;resident&quot;: 0
+    &quot;hmc_path&quot;: &quot;celestial-earth/dist/celestial-earth.hmc&quot;,
+    &quot;hmc_sha256&quot;: &quot;97896075e0ad01742972d4a22dfd69153cfe81484c036283621c4a920f49b38f&quot;,
+    &quot;requested&quot;: 3,
+    &quot;resident&quot;: 3
   },
   &quot;views&quot;: [
     {
-      &quot;bytes&quot;: 673893,
+      &quot;bytes&quot;: 717024,
       &quot;camera_distance_applied&quot;: 4.8881516456604,
       &quot;camera_distance_requested&quot;: 4.8881516456604,
       &quot;camera_pitch&quot;: 0.2800000011920929,
@@ -484,11 +484,11 @@ input[type="text"]:focus, input[type="search"]:focus, textarea:focus {
       &quot;camera_yaw&quot;: 0.7200000286102295,
       &quot;file&quot;: &quot;three-quarter-view-assumed.png&quot;,
       &quot;height&quot;: 768,
-      &quot;sha256&quot;: &quot;b364de9caf11cf029a1ba63c50abc90fe7916db4f6bf2e02052dfb0573b7bf34&quot;,
+      &quot;sha256&quot;: &quot;1a46e3ef2ce1f22abe1443af510e999e29967fdda03e5c39b146806f069ae847&quot;,
       &quot;width&quot;: 768
     },
     {
-      &quot;bytes&quot;: 673747,
+      &quot;bytes&quot;: 705417,
       &quot;camera_distance_applied&quot;: 4.8881516456604,
       &quot;camera_distance_requested&quot;: 4.8881516456604,
       &quot;camera_pitch&quot;: 0.11999999731779099,
@@ -500,11 +500,11 @@ input[type="text"]:focus, input[type="search"]:focus, textarea:focus {
       &quot;camera_yaw&quot;: 1.5707963705062866,
       &quot;file&quot;: &quot;side-view-assumed.png&quot;,
       &quot;height&quot;: 768,
-      &quot;sha256&quot;: &quot;7b8f6236c489b7e9821d738d2dadfbdb55d2187085ac2a68452c61dbdf80f5fa&quot;,
+      &quot;sha256&quot;: &quot;9f588bcbeeaeac715d9d0a787d1bd045e084839b474aab5c21097fda9aa87550&quot;,
       &quot;width&quot;: 768
     },
     {
-      &quot;bytes&quot;: 673183,
+      &quot;bytes&quot;: 708015,
       &quot;camera_distance_applied&quot;: 4.8881516456604,
       &quot;camera_distance_requested&quot;: 4.8881516456604,
       &quot;camera_pitch&quot;: 0.11999999731779099,
@@ -516,7 +516,7 @@ input[type="text"]:focus, input[type="search"]:focus, textarea:focus {
       &quot;camera_yaw&quot;: 0.0,
       &quot;file&quot;: &quot;front-view-assumed.png&quot;,
       &quot;height&quot;: 768,
-      &quot;sha256&quot;: &quot;613ec553b6c263d7510ca22c2584d98fceb4d0764ed8a4936bfb86f169a4f49d&quot;,
+      &quot;sha256&quot;: &quot;33dc12d637db25716c69dcf731f13301b2ba40680a4a9aa2d8c9f06c5c303ed4&quot;,
       &quot;width&quot;: 768
     }
   ]
@@ -553,7 +553,7 @@ input[type="text"]:focus, input[type="search"]:focus, textarea:focus {
     function submitViewportAnnotation() {
       var comment = (document.getElementById('ann-comment') || {}).value || '';
       var status = document.getElementById('ann-status');
-      var payload = { file: '\\?\C:\github\eco-intent\celestial-earth\dist\celestial-earth-pbr.10d', lane: 'working', frame_index: currentViewIndex, comment: comment, rating: 3 };
+      var payload = { file: 'celestial-earth/dist/celestial-earth.10d', lane: 'working', frame_index: currentViewIndex, comment: comment, rating: 3 };
       fetch('http://127.0.0.1:8787/api/project/annotations', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },

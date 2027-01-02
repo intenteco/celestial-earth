@@ -19,7 +19,7 @@
       0.0,
       0.0
     ],
-    "colors": "absent-renderer-default",
+    "colors": "canonical-SurfaceReading",
     "field_representation": "QuantizedMesh",
     "holo_segment_count": 24,
     "lighting": {
@@ -60,21 +60,21 @@
   "schema": "synth.native-10d-preview/v1",
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
-    "bytes": 2345152,
-    "path": "\\\\?\\C:\\github\\eco-intent\\celestial-earth\\dist\\celestial-earth-pbr.10d",
-    "sha256": "30a6aca2d34872a662da1e6fc77da61666f2a7d72eb04907d4479cd4bb9eb26e"
+    "bytes": 359424,
+    "path": "celestial-earth/dist/celestial-earth.10d",
+    "sha256": "6c7425aa6fdcd11699b0bc541595ec8dc275ba217d9d0c0e83947b6f2994d346"
   },
   "textures": {
-    "asset_key": "outputs/celestial-earth-pbr.10d",
+    "asset_key": "outputs/celestial-earth.10d",
     "auto_discovered": true,
-    "hmc_path": "\\\\?\\C:\\github\\eco-intent\\celestial-earth\\dist\\celestial-earth.hmc",
-    "hmc_sha256": "4d39c8edf1ca22fc01b6d7e4a94e78db35d2258491b88c659ff70e7dc028d854",
-    "requested": 0,
-    "resident": 0
+    "hmc_path": "celestial-earth/dist/celestial-earth.hmc",
+    "hmc_sha256": "97896075e0ad01742972d4a22dfd69153cfe81484c036283621c4a920f49b38f",
+    "requested": 3,
+    "resident": 3
   },
   "views": [
     {
-      "bytes": 673893,
+      "bytes": 717024,
       "camera_distance_applied": 4.8881516456604,
       "camera_distance_requested": 4.8881516456604,
       "camera_pitch": 0.2800000011920929,
@@ -86,11 +86,11 @@
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
       "height": 768,
-      "sha256": "b364de9caf11cf029a1ba63c50abc90fe7916db4f6bf2e02052dfb0573b7bf34",
+      "sha256": "1a46e3ef2ce1f22abe1443af510e999e29967fdda03e5c39b146806f069ae847",
       "width": 768
     },
     {
-      "bytes": 673747,
+      "bytes": 705417,
       "camera_distance_applied": 4.8881516456604,
       "camera_distance_requested": 4.8881516456604,
       "camera_pitch": 0.11999999731779099,
@@ -102,11 +102,11 @@
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
       "height": 768,
-      "sha256": "7b8f6236c489b7e9821d738d2dadfbdb55d2187085ac2a68452c61dbdf80f5fa",
+      "sha256": "9f588bcbeeaeac715d9d0a787d1bd045e084839b474aab5c21097fda9aa87550",
       "width": 768
     },
     {
-      "bytes": 673183,
+      "bytes": 708015,
       "camera_distance_applied": 4.8881516456604,
       "camera_distance_requested": 4.8881516456604,
       "camera_pitch": 0.11999999731779099,
@@ -118,7 +118,7 @@
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
       "height": 768,
-      "sha256": "613ec553b6c263d7510ca22c2584d98fceb4d0764ed8a4936bfb86f169a4f49d",
+      "sha256": "33dc12d637db25716c69dcf731f13301b2ba40680a4a9aa2d8c9f06c5c303ed4",
       "width": 768
     }
   ]
